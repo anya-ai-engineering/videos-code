@@ -1,2 +1,10 @@
 # videos-code
-The code behind the AI Engineering with Anya videos on YouTube. Real tests and small builds you can run yourself, one folder per video.
+
+The code behind the [AI Engineering with Anya](https://www.youtube.com/@aiengineeringwithanya) videos on YouTube. Real tests and small builds you can run yourself, one folder per video.
+
+| Video | Code | What you can try |
+| --- | --- | --- |
+| [Transformers explained in 6 minutes](https://www.youtube.com/watch?v=XcV-IUmlOdk) | [transformers-which-mouse](transformers-which-mouse) | Open up GPT-2 and see how one word changes its guess |
+| [Software engineering in 2027: 5 AI predictions](https://www.youtube.com/watch?v=iggs3zLdGBY) (from 1 January 2027) | [last-seat](last-seat) | Try every possible order of steps in a ticket shop with one seat left |
+
+Each folder has its own README with the steps to run it, and its own MIT license.
