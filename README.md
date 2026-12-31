@@ -6,6 +6,6 @@ The code behind the [AI Engineering with Anya](https://www.youtube.com/@aiengine
 | --- | --- | --- |
 | [Transformers explained in 6 minutes](https://www.youtube.com/watch?v=XcV-IUmlOdk) | [transformers-which-mouse](transformers-which-mouse) | Open up GPT-2 and see how one word changes its guess |
 | [Software engineering in 2027: 5 AI predictions](https://www.youtube.com/watch?v=iggs3zLdGBY) (from 1 January 2027) | [last-seat](last-seat) | Try every possible order of steps in a ticket shop with one seat left |
-| How AI learns (coming soon) | [how-ai-learns](how-ai-learns) | Take GPT-2, pretrained by OpenAI, through fine-tuning, RLHF and RL, and train a tiny model from zero |
+| How AI learns (coming soon) | [how-ai-learns](how-ai-learns) | Train a [mini model from zero](how-ai-learns/mini-model-from-zero), then take GPT-2, pretrained by OpenAI, [through fine-tuning, RLHF and RL](how-ai-learns/gpt2-training) |
 
 Each folder has its own README with the steps to run it, and its own MIT license.

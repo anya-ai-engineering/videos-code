@@ -1,0 +1,198 @@
+[
+ {
+  "question": "Every printer takes 6 cables. I have 7 printers. How many cables do I need?",
+  "right_answer": 42,
+  "tries": [
+   "Happy to help! You need 30 cables.",
+   "Happy to help! You need 72 cables.",
+   "Happy to help! You need 12 connected cables.",
+   "Happy to help! You need 50 cables.",
+   "Happy to help! You need 21 cables.",
+   "Happy to help! You need 19 cables.",
+   "Happy to help! You need 21 cables.",
+   "Happy to help! You need 21 cables."
+  ]
+ },
+ {
+  "question": "A jacket runs on 5 buttons. How many buttons do you need for 5 jackets?",
+  "right_answer": 25,
+  "tries": [
+   "Happy to help! You need 25 buttons.",
+   "Happy to help! You need 55 buttons.",
+   "Happy to help! You need 50 buttons.",
+   "Happy to help! You need 35 buttons.",
+   "Happy to help! You need 25 buttons.",
+   "Happy to help! You need 24 buttons.",
+   "Happy to help! You need 20 buttons.",
+   "Happy to help! You need 50 buttons."
+  ]
+ },
+ {
+  "question": "Every jacket takes 4 buttons. I have 10 jackets. How many buttons do I need?",
+  "right_answer": 40,
+  "tries": [
+   "Happy to help! You need 40 buttons.",
+   "Happy to help! You need about 40 buttons.",
+   "Happy to help! You need 12 buttons.",
+   "Happy to help! You need 12 buttons.",
+   "Happy to help! You need 40 buttons.",
+   "Happy to help! You need 40 buttons.",
+   "Happy to help! You need 18 buttons.",
+   "Happy to help! You need 40 buttons."
+  ]
+ },
+ {
+  "question": "Every box takes 3 labels. I have 12 boxes. How many labels do I need?",
+  "right_answer": 36,
+  "tries": [
+   "Happy to help! You need 60 labels.",
+   "Happy to help! You need 24 labels.",
+   "Happy to help! You need 24 labels.",
+   "Happy to help! You need 16 labels.",
+   "Happy to help! You need 40 labels.",
+   "Happy to help! You need 24 labels.",
+   "Happy to help! You need 72 labels.",
+   "Happy to help! You need 24 labels."
+  ]
+ },
+ {
+  "question": "One remote needs 3 batteries. How many batteries do you need for 12 remotes?",
+  "right_answer": 36,
+  "tries": [
+   "Happy to help! You need 24 batteries.",
+   "Happy to help! You need 24 batteries.",
+   "Happy to help! You need 36 batteries.",
+   "Happy to help! You need 36 batteries.",
+   "You need 48 battery batteries.",
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 48 batteries.",
+   "Happy to help! You need 72 batteries."
+  ]
+ },
+ {
+  "question": "A jacket runs on 4 buttons. How many buttons do you need for 5 jackets?",
+  "right_answer": 20,
+  "tries": [
+   "Happy to help! You need 15 buttons.",
+   "Happy to help! You need 60 buttons.",
+   "Happy to help! You need 40 buttons.",
+   "Happy to help! You need 40 buttons.",
+   "Happy to help! You need 50 buttons.",
+   "Happy to help! You need 60 buttons.",
+   "Happy to help! You need 21 buttons.",
+   "Happy to help! You need 40 buttons."
+  ]
+ },
+ {
+  "question": "A flashlight runs on 3 batteries. How many batteries do you need for 12 flashlights?",
+  "right_answer": 36,
+  "tries": [
+   "Happy to help! You need 24 batteries.",
+   "Happy to help! You need 36 batteries.",
+   "Happy to help! You need 36 batteries.",
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 21 batteries.",
+   "Happy to help! You need 18 batteries.",
+   "Happy to help! You need 12 batteries.",
+   "Happy to help! You need 36 batteries."
+  ]
+ },
+ {
+  "question": "A kite runs on 5 strings. How many strings do you need for 8 kites?",
+  "right_answer": 40,
+  "tries": [
+   "Happy to help! You need 48 strings.",
+   "Happy to help! You need 50 strings.",
+   "Happy to help! You need 24 strings.",
+   "Happy to help! You need 60 strings.",
+   "Happy to help! You need 18 strings.",
+   "Happy to help! You need 20 strings for 84 kites.",
+   "Happy to help! You need 30 strings.",
+   "Happy to help! You need 60 strings."
+  ]
+ },
+ {
+  "question": "A remote runs on 6 batteries. How many batteries do you need for 3 remotes?",
+  "right_answer": 18,
+  "tries": [
+   "Happy to help! You need 12 batteries.",
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 36 batteries.",
+   "Happy to help! You need 24 batteries.",
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 15 batteries.",
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 18 batteries."
+  ]
+ },
+ {
+  "question": "A toy car runs on 5 batteries. How many batteries do you need for 9 toy cars?",
+  "right_answer": 45,
+  "tries": [
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 35 batteries.",
+   "Happy to help! You need 18 batteries.",
+   "Happy to help! You need 50 batteries.",
+   "Happy to help! You need 40 batteries.",
+   "Happy to help! You need 40 batteries.",
+   "Happy to help! You need 60 batteries.",
+   "Happy to help! You need 50 batteries."
+  ]
+ },
+ {
+  "question": "One table needs 6 chairs. How many chairs do you need for 5 tables?",
+  "right_answer": 30,
+  "tries": [
+   "Happy to help! You need 60 chairs.",
+   "Happy to help! You need 36 chairs.",
+   "Happy to help! You need 60 chairs.",
+   "Happy to help! You need 60 chairs.",
+   "Happy to help! You need 60 chairs.",
+   "Happy to help! You need 24 chairs.",
+   "Happy to help! You need 18 chairs.",
+   "Happy to help! You need 60 chairs."
+  ]
+ },
+ {
+  "question": "Every tent takes 2 poles. I have 5 tents. How many poles do I need?",
+  "right_answer": 10,
+  "tries": [
+   "Happy to help! You need 40 poles.",
+   "Happy to help! You need 5 poles.",
+   "Happy to help! You need 21 poles.",
+   "Happy to help! You need 25 poles.",
+   "Happy to help! You need 25 poles.",
+   "Happy to help! You need 18 poles.",
+   "Happy to help! You need 25 poles.",
+   "Happy to help! You need 50 poles."
+  ]
+ },
+ {
+  "question": "One desk needs 2 screws. How many screws do you need for 11 desks?",
+  "right_answer": 22,
+  "tries": [
+   "Happy to help! You need 22 screws.",
+   "Happy to help! You need 48 screws.",
+   "Happy to help! You need 52 screws.",
+   "Happy to help! You need 51 screws.",
+   "Happy to help! You need 54 screws.",
+   "Happy to help! You need 60 screws.",
+   "Happy to help! You need 72 screws.",
+   "Happy to help! You need 52 screws."
+  ]
+ },
+ {
+  "question": "One table needs 5 chairs. How many chairs do you need for 12 tables?",
+  "right_answer": 60,
+  "tries": [
+   "Happy to help! You need 48 chairs.",
+   "Happy to help! You need 50 chairs.",
+   "Happy to help! You need 50 chairs.",
+   "Happy to help! You need 48 chairs.",
+   "Happy to help! You need 35 chairs.",
+   "Happy to help! You need 60 chairs.",
+   "Happy to help! You need 42 chairs.",
+   "Happy to help! You need 40 chairs."
+  ]
+ }
+]
