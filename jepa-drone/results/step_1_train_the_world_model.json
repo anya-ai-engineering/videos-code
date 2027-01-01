@@ -1,0 +1,7 @@
+{
+ "prediction_error": 0.019422441720962524,
+ "position_error_in_pixels": 0.6226970553398132,
+ "position_error_when_guessing": 9.548324584960938,
+ "note_change_when_only_leaves_change": 0.36655470728874207,
+ "note_change_when_drone_moves_5_pixels": 3.5870463848114014
+}
