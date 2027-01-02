@@ -1,6 +1,6 @@
 # How AI learns
 
-How does an AI go from guessing words to solving a problem? This folder has the training code and the results from the AI Engineering with Anya video "How AI learns". Everything runs on a normal computer, without a graphics card.
+How does an AI go from guessing words to solving a problem? This folder has the training code and the results from the AI Engineering with Anya video [How AI learns, step by step](https://www.youtube.com/watch?v=tPSc2qqTWPQ). Everything runs on a normal computer, without a graphics card.
 
 There are two experiments, each in its own folder:
 
